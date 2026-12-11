@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudia | Developer</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:sans-serif; }
+body { background:#0f0f1e; color:white; overflow-x:hidden; }
+
+/* ANIMATED BACKGROUND */
+.blob { position:fixed; border-radius:50%; filter:blur(80px); opacity:0.6; z-index:-1; animation:float 8s ease-in-out infinite; }
+.blob1 { width:300px; height:300px; background:#ff6b9d; top:-50px; left:-50px; }
+.blob2 { width:350px; height:350px; background:#a855f7; bottom:-50px; right:-50px; animation-delay:2s; }
+.blob3 { width:200px; height:200px; background:#00d4ff; top:50%; left:50%; animation-delay:4s; }
+@keyframes float { 0%,100%{ transform:translateY(0)} 50%{ transform:translateY(-40px)} }
+
+/* HERO */
+.hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; }
+.hero h1 { font-size:52px; background:linear-gradient(90deg,#ff6b9d,#a855f7,#00d4ff,#ff6b9d); background-size:300% 100%; -webkit-background-clip:text; -webkit-text-fill-color:transparent; animation:gradient 4s linear infinite; }
+@keyframes gradient { 0%{background-position:0%} 100%{background-position:300%} }
+.hero h2 { font-size:24px; margin:15px 0; color:#ffd1e8; min-height:30px; }
+.hero p { color:#ccc; max-width:500px; line-height:1.6; }
+.btn { background:linear-gradient(90deg,#ff6b9d,#a855f7); color:white; padding:14px 28px; border-radius:30px; text-decoration:none; font-weight:bold; margin:10px; display:inline-block; transition:0.3s; box-shadow:0 10px 30px rgba(255,107,157,0.4); }
+.btn:hover { transform:scale(1.1) rotate(-2deg); }
+
+/* SECTIONS */
+section { padding:60px 20px; max-width:800px; margin:auto; }
+h3 { font-size:32px; margin-bottom:20px; text-align:center; color:#ff6b9d; }
+.card { background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); padding:25px; border-radius:20px; margin:15px 0; backdrop-filter:blur(10px); transition:0.3s; }
+.card:hover { transform:translateY(-10px) scale(1.02); border-color:#ff6b9d; box-shadow:0 20px 40px rgba(255,107,157,0.3); }
+
+/* SKILLS */
+.skill { margin:15px 0; }
+.bar { background:#333; height:12px; border-radius:10px; overflow:hidden; }
+.fill { height:100%; width:0; border-radius:10px; background:linear-gradient(90deg,#ff6b9d,#a855f7,#00d4ff); transition:width 1.5s; }
+
+/* REVEAL ANIMATION */
+.reveal { opacity:0; transform:translateY(40px); transition:0.8s; }
+.reveal.show { opacity:1; transform:translateY(0); }
+</style>
+</head>
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+
+<div class="hero">
+  <p style="font-size:50px;">👋</p>
+  <h1>Hi, I'm Claudia!</h1>
+  <h2 id="typing"></h2>
+  <p>Aspiring Developer from Tembisa, South Africa 🇿🇦<br>
+  I build colourful, fun apps that actually work!</p>
+  <div style="margin-top:25px;">
+    <a class="btn" href="#projects">View My Work ↓</a>
+    <a class="btn" href="#contact" style="background:white; color:#a855f7;">Contact Me</a>
+  </div>
+</div>
+
+<section class="reveal">
+  <h3>About Me 💖</h3>
+  <div class="card">
+    <p style="line-height:1.7;">I started coding on my phone with Pydroid. No laptop, no excuses — just passion!
+    I love turning ideas into real websites and apps that people can actually use.
+    My goal: become a Junior Developer and build apps for real businesses in SA.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <h3>My Skills 🛠️</h3>
+  <div class="card">
+    <div class="skill"><b>HTML & CSS</b><div class="bar"><div class="fill" data-w="90%"></div></div></div>
+    <div class="skill"><b>JavaScript</b><div class="bar"><div class="fill" data-w="75%"></div></div></div>
+    <div class="skill"><b>Python</b><div class="bar"><div class="fill" data-w="80%"></div></div></div>
+    <div class="skill"><b>Git & GitHub</b><div class="bar"><div class="fill" data-w="70%"></div></div></div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h3>My Projects 🚀</h3>
+  <div class="card">
+    <h4>🧮 Claudia's App Hub</h4>
+    <p style="color:#ccc; margin:10px 0;">Calculator + To-Do List + Password Generator in ONE app!</p>
+    <p>HTML • CSS • JavaScript</p>
+    <a class="btn" href="https://beingclaudia5-cloud.github.io" target="_blank">Live Demo ↗</a>
+  </div>
+  <div class="card">
+    <h4>💇‍♀️ Salon Booking App</h4>
+    <p style="color:#ccc; margin:10px 0;">Coming Soon - Book appointments, pick services, see prices!</p>
+    <p>Python • HTML • JavaScript</p>
+    <a class="btn" href="#">Coming Soon</a>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h3>Let's Connect! 💌</h3>
+  <div class="card" style="text-align:center;">
+    <p>Want to work with me? Let's chat!</p><br>
+    <a class="btn" href="https://github.com/beingclaudia5-cloud">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/beingclaudiaxo">LinkedIn</a>
+  </div>
+  <p style="text-align:center; color:#888; margin-top:20px;">Built with 💖 by Claudia | 2026</p>
+</section>
+
+<script>
+// TYPING EFFECT
+const texts = ["Aspiring Developer 💻", "Python Lover 🐍", "Future Junior Dev 🚀", "Girl Who Codes 💖"];
+let ti=0, ci=0, del=false;
+function type(){
+  let cur = texts[ti];
+  document.getElementById('typing').innerText = cur.slice(0,ci);
+  if(!del){ ci++; if(ci>cur.length){ del=true; setTimeout(type,1200); return; } }
+  else { ci--; if(ci==0){ del=false; ti=(ti+1)%texts.length; } }
+  setTimeout(type, del?50:100);
+}
+type();
+
+// SCROLL REVEAL + SKILL BARS
+const obs = new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('show');
+      e.target.querySelectorAll('.fill').forEach(f=> f.style.width=f.dataset.w);
+    }
+  });
+},{threshold:0.2});
+document.querySelectorAll('.reveal').forEach(el=> obs.observe(el));
+</script>
+</body>
+</html>
